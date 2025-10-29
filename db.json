@@ -1,0 +1,18 @@
+{
+  "Practice": [
+    {
+      "id": "115e",
+      "name": "amit",
+      "age": "1",
+      "contact": "3",
+      "city": "indore"
+    },
+    {
+      "id": "92e1",
+      "name": "lovekush",
+      "age": "3",
+      "contact": "3",
+      "city": "indore"
+    }
+  ]
+}
